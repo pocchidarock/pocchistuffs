@@ -3,7 +3,7 @@ name: Large Fluxite Wall
 description: Protects structures from enemy projectiles. Has properties of plastanium, surge, and phase walls.
 size: 2
 
-health: 5000
+health: 4800
 lightningChance: 0.15
 lightningColor: d6fdffff
 lightningLength: 20

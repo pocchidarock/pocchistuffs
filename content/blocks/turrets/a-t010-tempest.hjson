@@ -759,7 +759,7 @@ ammoTypes: {
       ]
     }
 
-    bulletInterval: 8
+    bulletInterval: 6
     intervalBullet: {
       type: BulletType
       collides: false

@@ -1,0 +1,34 @@
+captureWave: 30
+difficulty: 5
+planet: serpulo
+sector: 178
+outline: false
+name: Ruined Passage
+description: '''
+Beyond the valley lie the remnants of a large structure, demolished by large-scale bombardment.
+
+Enemy units highly capable of breaching fortified defences are located in this sector. Do not let them overwhelm your forces.
+'''
+
+
+research: {
+  parent: a-m002-deserted-valley
+  objectives: [
+	{
+		type: Research
+  		content: air-factory
+	}
+	{
+		type: Research
+  		content: additive-reconstructor
+	}
+    {
+    	type: SectorComplete
+    	preset: frontier
+    }
+	{
+    	type: SectorComplete
+    	preset: a-m002-deserted-valley
+    }
+  ]
+}

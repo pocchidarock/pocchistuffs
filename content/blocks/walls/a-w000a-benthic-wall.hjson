@@ -1,0 +1,18 @@
+type: Wall
+name: Benthic Wall
+description: Protects structures from enemy projectiles. Can only be placed on water.
+size: 1
+
+requiresWater: true
+placeableLiquid: true
+
+health: 650
+
+category: defense
+
+research: titanium-wall
+
+requirements: [
+ a-i001-pallarite/5
+ lead/2
+]

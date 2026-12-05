@@ -1,0 +1,97 @@
+name: Premise
+description: Fires piercing blasts at enemy targets.
+
+research: {
+  parent: flare
+  objectives: [
+    {
+      type: SectorComplete
+      preset: biomassFacility
+    }
+  ]
+}
+
+flying: true
+speed: 2.2
+accel: 0.09
+drag: 0.03
+itemCapacity: 10
+health: 95
+rotateSpeed: 4
+armor: 0
+engineOffset: 5.6
+engineSize: 2.75
+hitSize: 9
+
+abilities: [
+  {
+    type: MoveEffectAbility
+    x: 0
+    y: -5.6
+    effect: missileTrail
+    color: bf92f9ff
+    effectParam: 2
+    interval: 4
+    minVelocity: 0.2
+  }
+]
+
+circleTarget: true
+omniMovement: false
+circleTargetRadius: 25
+wreckSoundVolume: 0.7
+
+moveSound: loopThruster
+moveSoundPitchMax: 1.6
+moveSoundPitchMin: 0.4
+moveSoundVolume: 0.2
+
+targetFlags: [
+  drill
+  null
+]
+
+weapons: [
+  {
+    reload: 30
+    mirror: false
+    rotate: false
+    x: 0
+	y: 4
+    shootSound: shootFuse
+    shootSoundVolume: .2
+
+	shootCone: 6
+
+	shootStatus: unmoving
+	shootStatusDuration: 10
+    bullet: {
+	    type: ShrapnelBulletType
+		recoil: -2
+		pierceCap: 3
+	    lifetime: 18
+  	  	length: 60
+	    damage: 22
+	    width: 8
+	    serrationLenScl: 1
+	    serrationFadeOffset: .75
+	    serrations: 3
+	    fromColor: bf92f9ff
+ 	    toColor: bf92f9ff
+		shootEffect: none
+		smokeEffect: {
+	    	type: ParticleEffect
+	    	colorTo: bf92f9ff
+    		colorFrom: ffffffff
+		    cone: 60
+		    strokeFrom: 1.5
+		    strokeTo: .7
+		    lenFrom: 4
+		    lenTo: 6
+		    line: true
+		    lifetime: 12
+		    interp: pow3Out
+    	}
+    }
+  }
+]

@@ -1,0 +1,94 @@
+name: Thesis
+description: Spews flame at enemy ground targets.
+
+research: {
+  parent: a-u001a-premise
+  objectives: [
+    {
+      type: SectorComplete
+      preset: a-m003-ruined-passage
+    }
+  ]
+}
+
+flying: true
+speed: 1.9
+accel: 0.06
+drag: 0.045
+itemCapacity: 0
+health: 450
+rotateSpeed: 3.8
+armor: 2
+engineOffset: 8
+engineSize: 3
+hitSize: 12
+faceTarget: false
+targetAir: false
+range: 156
+autoDropBombs: true
+
+targetFlags: [
+  generator
+  null
+]
+
+abilities: [
+  {
+    type: MoveEffectAbility
+    x: 0
+    y: -8
+    effect: missileTrail
+    color: bf92f9ff
+    effectParam: 2.3
+    interval: 4
+    minVelocity: 0.2
+  }
+]
+
+circleTarget: true
+omniMovement: false
+circleTargetRadius: 35
+
+moveSound: loopThruster
+moveSoundPitchMax: 1.15
+moveSoundPitchMin: 0.55
+moveSoundVolume: 0.4
+
+weapons: [
+  {
+    reload: 115
+    mirror: false
+    rotate: false
+    x: 0
+	  y: 4
+    shootSound: shootFlame
+    shootSoundVolume: .75
+	  soundPitchMax: 1.4
+	  soundPitchMin: 0.8
+
+	  shootCone: 180
+	  inaccuracy: 60
+	  ignoreRotation: true
+
+	  shoot: {
+		shots: 10
+		shotDelay: 5
+	  }
+
+    minShootVelocity: 1
+    bullet: {
+	    type: FireBulletType
+      shootEffect: none
+      radius: 6
+	    lifetime: 24
+	    damage: 10
+      collides: true
+      collidesGround: true
+      collidesTiles: true
+      collidesAir: false
+		  pierce: true
+      pierceBuilding: true
+      fireTrailChance: .03
+    }
+  }
+]

@@ -5,9 +5,9 @@ sector: 179
 outline: false
 name: Deserted Valley
 description: '''
-Closer to the wastes lie a desolate valley.
+Further past the wastes lies a desolate valley. 
 
-Prepare for a wide variety of enemy attacks, move onwards.
+Prepare for a wide variety of enemy attacks. Endure the onslaught and advance.
 '''
 
 
@@ -28,6 +28,10 @@ research: {
     {
     	type: SectorComplete
     	preset: windsweptIslands
+    }
+	{
+    	type: SectorComplete
+    	preset: a-m001-smothered-compound
     }
   ]
 }

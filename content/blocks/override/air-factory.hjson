@@ -1,0 +1,26 @@
+plans: [
+    {
+        unit: flare
+        requirements: [
+            silicon/15
+        ]
+        time: 900
+    }
+    {
+        unit: a-u001a-premise
+        requirements: [
+            silicon/20
+            lead/15
+            graphite/10
+        ]
+        time: 1200
+    }
+    {
+        unit: mono
+        requirements: [
+            silicon/30
+            lead/15
+        ]
+        time: 2100
+    }
+]

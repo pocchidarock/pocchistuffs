@@ -1,0 +1,96 @@
+type: ShockMine
+name: Naval Mine
+description: Explodes upon enemy unit contact. Can only be placed on water.
+size: 2
+
+category: effect
+
+requiresWater: true
+placeableLiquid: true
+variants: 2
+
+targetable: false
+underBullets: true
+
+research: a-s003-impact-mine
+hasShadow: false
+health: 1800
+tileDamage: 900
+damage: 420
+length: 0
+tendrils: 0
+shots: 1
+bullet: {
+   type: ArtilleryBulletType
+   lifetime: 0
+   splashDamage: 420
+   splashDamageRadius: 45
+   scaledSplashDamage: true
+   speed: 0
+   knockback: 12
+   despawnEffect: {
+      type: MultiEffect
+      effects: [
+         {
+            type: ParticleEffect
+            particles: 22
+            lifetime: 120
+            layer: 110.05
+            interp: circleOut
+            cone: 360
+            length: 30
+            sizeInterp: sineIn
+            sizeFrom: 7
+            sizeChangeStart: 45
+            colorFrom: ffffff2f
+            colorTo: ffffff00
+         }
+         {
+            type: ParticleEffect
+            particles: 16
+            lifetime: 135
+            layer: 110.045
+            interp: circleOut
+            cone: 360
+            length: 45
+            sizeInterp: sineIn
+            sizeFrom: 8.3
+            sizeChangeStart: 45
+            colorFrom: 6475c3
+            colorTo: 6475c380
+         }
+         {
+            type: ParticleEffect
+            particles: 35
+            lifetime: 95
+            layer: 110.04
+            interp: circleOut
+            cone: 360
+            length: 60
+            sizeInterp: sineOut
+            line: true
+            strokeFrom: 1.5
+            lenFrom: 20
+            lenTo: 0.5
+            sizeChangeStart: 45
+            colorFrom: ffffff2f
+            colorTo: ffffff00
+         }
+         {
+            type: WaveEffect
+            lifetime: 30
+            colorTo: ffffff80
+            sizeTo: 45
+            strokeFrom: 2.5
+            interp: sineOut
+         }
+      ]
+
+   }
+}
+
+requirements: [
+ a-i002-serpluxium/12
+ lead/25
+ silicon/30
+]

@@ -1,0 +1,18 @@
+type: Wall
+name: Large Benthic Wall
+description: Protects structures from enemy projectiles. Can only be placed on water.
+size: 2
+
+requiresWater: true
+placeableLiquid: true
+
+health: 2600
+
+category: defense
+
+research: a-w000a-benthic-wall
+
+requirements: [
+ a-i001-pallarite/20
+ lead/8
+]

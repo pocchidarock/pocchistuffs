@@ -3,7 +3,7 @@ name: Serpluxium Wall
 description: Protects structures from enemy projectiles.
 size: 2
 
-health: 7200
+health: 6000
 armor: 8
 
 category: defense

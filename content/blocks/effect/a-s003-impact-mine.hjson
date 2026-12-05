@@ -5,7 +5,10 @@ description: Explodes upon enemy unit contact.
 category: effect
 
 research: shock-mine
+
 hasShadow: false
+
+hasShadow: true
 health: 75
 tileDamage: 25
 damage: 320
@@ -16,7 +19,7 @@ bullet: {
    type: ArtilleryBulletType
    lifetime: 0
    splashDamage: 320
-   splashDamageRadius: 30
+   splashDamageRadius: 35
    scaledSplashDamage: true
    speed: 0
    despawnEffect: blastExplosion

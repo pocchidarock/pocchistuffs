@@ -1,0 +1,10 @@
+upgrades: [
+  [nova, pulsar]
+  [dagger, mace]
+  [crawler, atrax]
+  [flare, horizon]
+  [mono, poly]
+  [a-u001a-premise, a-u001b-thesis]
+  [risso, minke]
+  [retusa, oxynoe]
+]

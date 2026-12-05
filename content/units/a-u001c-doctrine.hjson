@@ -1,0 +1,163 @@
+name: Doctrine
+description: Shoots explosive rounds that can bounce between enemy targets.
+
+research: a-u001b-thesis
+
+lowAltitude: true
+flying: true
+speed: 1.6
+accel: 0.03
+drag: 0.02
+itemCapacity: 80
+health: 950
+rotateSpeed: 3.2
+armor: 4
+engineOffset: 14
+engineSize: 3.5
+hitSize: 22
+
+abilities: [
+  {
+    type: MoveEffectAbility
+    x: -13
+    y: -2
+    effect: missileTrail
+    color: bf92f9ff
+    effectParam: 2.3
+    interval: 5
+    minVelocity: 0.2
+  }
+  {
+    type: MoveEffectAbility
+    x: 13
+    y: -2
+    effect: missileTrail
+    color: bf92f9ff
+    effectParam: 2.3
+    interval: 5
+    minVelocity: 0.2
+  }
+]
+
+engines: [
+  {
+    x: 13
+    y: -2
+    radius: 3.2
+    rotation: -45
+  }
+  {
+    x: -13
+    y: -2
+    radius: 3.2
+    rotation: -135
+  }
+]
+
+
+targetFlags: [
+  storage
+  battery
+  turret
+  null
+]
+
+weapons: [
+  {
+    name: doctrine-mount
+    reload: 90
+    mirror: true
+    rotate: true
+    rotateSpeed: 5
+    shake: 1.8
+    recoil: 3
+    alternate: true
+    x: 6
+    shootSound: shootArtillery
+    soundPitchMax: 1.8
+    soundPitchMin: 1.4
+    shootSoundVolume: 0.8
+
+    bullet: {
+      type: BasicBulletType
+      shrinkY: 0
+      lifetime: 16
+      speed: 10
+      damage: 52
+
+      despawnShake: 1
+
+      status: sapped
+      statusDuration: 180
+
+      splashDamage: 25
+      splashDamageRadius: 12
+      width: 8
+      height: 18
+      hitColor: bf92f9ff
+      backColor: bf92f9ff
+      frontColor: ffffff
+
+      trailColor: bf92f9ff
+      trailWidth: 1.2
+      trailLength: 8
+      trailInterval: 4
+      trailEffect: {
+        type: ParticleEffect
+        particles: 2
+        lifetime: 10
+        interp: circleOut
+        cone: 360
+        length: 15
+        sizeInterp: sineOut
+        line: true
+        strokeFrom: 1.5
+        lenFrom: 6
+        lenTo: 0
+        sizeChangeStart: 45
+        colorFrom: bf92f9ff
+        colorTo: bf92f9ff
+      }
+
+      pierceCap: 3
+      pierce: true
+      pierceBuilding: true
+      pierceDamageFactor: 0.05
+
+      homingPower: 50
+
+      despawnEffect: {
+      type: ExplosionEffect
+      lifetime: 15
+      waveRad: 12
+      waveStroke: 2
+      waveLife: 8
+      sparkRad: 8
+      smokeRad: 8
+      smokeSize: 6
+      smokes: 4
+      sparks: 4
+      sparkStroke: 2
+      sparkLen: 6
+      sparkColor: bf92f9ff
+      smokeColor: bf92f980
+      }
+      hitEffect: {
+      type: ExplosionEffect
+      lifetime: 15
+      waveRad: 12
+      waveStroke: 2
+      waveLife: 8
+      sparkRad: 8
+      smokeRad: 8
+      smokeSize: 6
+      smokes: 4
+      sparks: 4
+      sparkStroke: 2
+      sparkLen: 6
+      sparkColor: bf92f9ff
+      smokeColor: bf92f980
+      }
+    }
+  }
+]
