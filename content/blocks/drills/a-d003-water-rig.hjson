@@ -5,7 +5,7 @@ category: production
 size: 3
 
 result: water
-pumpAmount: .45
+pumpAmount: .5
 liquidCapacity: 120
 attribute: water
 rotateSpeed: 4
