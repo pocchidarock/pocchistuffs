@@ -14,16 +14,16 @@ underBullets: true
 
 research: a-s003-impact-mine
 hasShadow: false
-health: 1800
+health: 900
 tileDamage: 900
-damage: 420
+damage: 840
 length: 0
 tendrils: 0
 shots: 1
 bullet: {
    type: ArtilleryBulletType
    lifetime: 0
-   splashDamage: 420
+   splashDamage: 840
    splashDamageRadius: 45
    scaledSplashDamage: true
    speed: 0
