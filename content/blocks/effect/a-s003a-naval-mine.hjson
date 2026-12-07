@@ -16,14 +16,14 @@ research: a-s003-impact-mine
 hasShadow: false
 health: 900
 tileDamage: 900
-damage: 840
+damage: 950
 length: 0
 tendrils: 0
 shots: 1
 bullet: {
    type: ArtilleryBulletType
    lifetime: 0
-   splashDamage: 840
+   splashDamage: 950
    splashDamageRadius: 45
    scaledSplashDamage: true
    speed: 0

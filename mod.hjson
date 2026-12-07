@@ -5,12 +5,11 @@ description:
 '''
 serpulo+
 
-THE MOD IS IN A VERY UNFINISHED STATE!
 content is up to endgame but only polished up until windswept islands, more sectors coming soon.
 '''
 
 subtitle: "[#f695d5[]]turrets... turrets."
-version: v0.791
+version: v0.792
 minGameVersion: 160.7
 dependencies: []
 hideBrowser: false
