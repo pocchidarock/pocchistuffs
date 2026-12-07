@@ -2,7 +2,7 @@ type: ConsumeGenerator
 
 size: 2
 name: Oil Generator
-description: Generates power from combusting oil.
+description: Generates power by combusting oil.
 
 powerProduction: 7
 
