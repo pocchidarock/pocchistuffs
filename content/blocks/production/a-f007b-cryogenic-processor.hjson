@@ -30,7 +30,7 @@ category: crafting
 research: a-f007a-cryogenic-blender
 
 requirements: [
- lead/300
+ titanium/300
  a-i001-pallarite/250
  silicon/295
  metaglass/175
