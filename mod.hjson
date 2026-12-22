@@ -9,7 +9,7 @@ content is up to endgame but progression is only polished up until windswept isl
 '''
 
 subtitle: "[#f695d5[]]turrets... turrets."
-version: v0.8
+version: 0.8.1
 minGameVersion: 160.7
 dependencies: []
 hideBrowser: false
