@@ -1,0 +1,97 @@
+name: Schism
+type: legs
+
+rotateSpeed: 3
+speed: 1.5
+
+armor: 45
+hitSize: 13
+useUnitCap: false
+health: 2500
+hideDatabase: true
+playerControllable: false
+
+legCount: 4
+legLength: 8
+legForwardScl: 0.6
+legMoveSpace: 1
+hovering: true
+shadowElevation: 0.2
+
+targetFlags: [
+  battery
+  null
+]
+
+groundLayer: 74
+
+weapons: [
+  {
+    reload: 1
+    shootCone: 360
+    shootY: 0
+    mirror: false
+    x: 0
+    shootOnDeath: true
+    shake: 3
+    shootSound: explosionArtilleryShock
+    
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 320
+      buildingDamageMultiplier: 0.65
+      scaledSplashDamage: true
+      splashDamageRadius: 80
+      despawnSound: none
+      despawnEffect: {
+        type: ExplosionEffect
+        lifetime: 80
+        waveRad: 80
+        waveStroke: 5
+        waveLife: 25
+        sparkRad: 85
+        smokeRad: 70
+        smokeSize: 20
+        smokes: 12
+        sparks: 15
+        sparkStroke: 2
+        sparkLen: 36
+        sparkColor: bf92f9
+        smokeColor: bf92f980
+        waveColor: bf92f9
+      }
+      status: sapped
+      statusDuration: 480
+
+      lightningColor: bf92f9
+      lightning: 10
+      lightningDamage: 25
+      lightningLength: 8
+      lightningLengthRand: 15
+    }
+  }
+  {
+    predictTarget: false
+    reload: 100
+    mirror: false
+    x: 0
+    y: 0
+    recoil: 0
+    alwaysShooting: true
+    shootSound: none
+
+    shootStatus: saproxid-deplete
+    shootStatusDuration: 9999999
+    
+    bullet: {
+      shootEffect: none
+      smokeEffect: none
+      type: BulletType
+      lifetime: 0
+      despawnEffect: none
+      damage: 0
+      collides: false
+      hitEffect: none
+    }
+  }
+]

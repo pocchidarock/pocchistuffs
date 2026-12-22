@@ -1,0 +1,69 @@
+name: Thorium Bomb
+
+rotateSpeed: 0
+speed: 0
+accel: 0
+drag: 1
+armor: 60
+hitSize: 25
+useUnitCap: false
+health: 2500
+hideDatabase: true
+playerControllable: false
+
+groundLayer: 70.01
+
+weapons: [
+  {
+    reload: 1
+    shootCone: 360
+    shootY: 0
+    mirror: false
+    x: 0
+    shootOnDeath: true
+    aiControllable: false
+    shake: 30
+    shootSound: explosionReactor
+    
+    bullet: {
+      type: ExplosionBulletType
+      despawnEffect: reactorExplosion
+      splashDamage: 6000
+      scaledSplashDamage: true
+      splashDamageRadius: 140
+      buildingDamageMultiplier: 0.35
+      despawnSound: none
+
+      despawnUnit: schism
+      despawnUnitCount: 5
+      despawnUnitRadius: 80
+
+      status: sapped
+      statusDuration: 720
+    }
+  }
+  {
+    predictTarget: false
+    reload: 100
+    mirror: false
+    x: 0
+    y: 0
+    recoil: 0
+    alwaysShooting: true
+    shootSound: none
+
+    shootStatus: saproxid-deplete
+    shootStatusDuration: 9999999
+    
+    bullet: {
+      shootEffect: none
+      smokeEffect: none
+      type: BulletType
+      lifetime: 0
+      despawnEffect: none
+      damage: 0
+      collides: false
+      hitEffect: none
+    }
+  }
+]

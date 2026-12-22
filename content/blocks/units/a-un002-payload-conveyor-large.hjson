@@ -1,0 +1,15 @@
+type: PayloadConveyor
+name: Large Payload Conveyor
+description: Moves even larger payloads, such as units from factories.
+size: 5
+
+category: units
+research: payload-conveyor
+
+canOverdrive: false
+payloadLimit: 5
+
+requirements: [
+  thorium/10
+  graphite/10
+]

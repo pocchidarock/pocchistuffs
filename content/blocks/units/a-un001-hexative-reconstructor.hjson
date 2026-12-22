@@ -1,0 +1,53 @@
+type: Reconstructor
+name: Hexative Reconstructor
+description: Upgrades inputted units to the sixth and final tier.
+
+size: 11
+
+liquidCapacity: 1500
+
+constructTime: 21600
+
+consumes: {
+  power: 60
+  items: {
+    items: [
+      silicon/1500
+      plastanium/900
+      thorium/1000
+      surge-alloy/750
+      a-i003-fluxite/250
+    ]
+  }
+  liquids: {
+    liquids: [
+      a-l001-supercoolant/2.5
+    ]
+  }
+}
+
+category: units
+research: {
+  parent: tetrative-reconstructor
+  objectives: [
+    {
+      type: SectorComplete
+      preset: planetaryTerminal
+    }
+  ]
+}
+
+requirements: [
+  plastanium/1250
+  a-i002-serpluxium/1000
+  thorium/2500
+  silicon/6500
+  a-i001-pallarite/1400
+  a-i003-fluxite/850
+]
+
+upgrades: [
+  [corvus, a-u004a-cygnus]
+  [reign, a-u003a-monarch]
+  [toxopid, a-u005a-saproxid]
+]

@@ -1,0 +1,335 @@
+type: legs
+name: Saproxid
+description: Deploys a thorium bomb and spews sapping bolts at enemy targets.
+
+research: toxopid
+speed: 0.47
+drag: 0.11
+health: 86000
+fogRadius: 30
+rotateSpeed: 1.7
+armor: 40
+hitSize: 40
+drownTimeMultiplier: 6
+
+allowLegStep: true
+
+stepSound: walkerStep
+stepSoundVolume: 1.2
+stepSoundPitch: 0.9
+
+stepShake: 1.5
+legCount: 8
+legBaseOffset: 13
+legPairOffset: 6
+legLength: 130
+legMoveSpace: 0.5
+legExtension: -18
+legLengthScl: 0.9
+rippleScale: 4
+legSpeed: 0.4
+
+legSplashDamage: 105
+legSplashRange: 76
+
+hovering: true
+shadowElevation: 1
+groundLayer: 75
+
+weapons: [
+    {
+        mirror: false
+        x: 0
+        y: -11
+        baseRotation: 180
+        recoil: 0
+        reload: 750
+        name: saproxid
+        shootCone: 360
+        parts: [{
+            type: RegionPart
+            suffix: -bomb-full
+            under: true
+            layerOffset: -0.01
+            mirror: false
+            progress: reload
+            color: 9b9b9b
+            colorTo: 9b9b9b00
+            outline: false
+            x: 0
+            y: 0
+        }]
+
+        shootSound: unitCreate
+        bullet: {
+            type: MultiBulletType
+            damage: 0
+            splashDamage: 6000
+            scaledSplashDamage: true
+            splashDamageRadius: 140
+            buildingDamageMultiplier: 0.35
+            despawnSound: none
+
+            despawnUnit: schism
+            despawnUnitCount: 5
+
+            status: sapped
+            statusDuration: 720
+
+            shootEffect: {
+                type: ParticleEffect
+                colorFrom: ffffffff
+                colorTo: ffd37fff
+                length: 60
+                line: true
+                strokeFrom: 3
+                lenFrom: 25
+                interp: pow3Out
+                lifetime: 60
+                cone: 50
+                particles: 16
+            }
+            bullets: [
+                {
+                splashDamageRadius: 46
+                scaledSplashDamage: true
+                smokeEffect: none
+                collides: false
+                collidesTiles: false
+                reflectable: false
+                absorbable: false
+                despawnSound: explosion 
+                despawnShake: 2
+                type: BulletType
+                parts: [{
+                    type: RegionPart
+                    name: pocchistuffs-saproxid-bomb-full
+                    mirror: false
+                    color: ffffff
+                    blending: normal
+                    x: 0
+                    y: 0
+                }]
+                layer: 80
+                drag: 0.1
+                speed: 4.3
+                lifetime: 45
+                splashDamage: 95
+                hittable: false
+                despawnEffect: {
+                    type: MultiEffect
+                    effects: [
+                        {
+                        type: ParticleEffect
+                        colorFrom: 7f7f7f80
+                        colorTo: 7f7f7f00
+                        length: 90
+                        sizeFrom: 12
+                        sizeChangeStart: 30
+                        sizeTo: 3
+                        interp: pow3Out
+                        lifetime: 100
+                        layer: 70
+                        cone: 360
+                        particles: 35
+                        }
+                        {
+                        type: WaveEffect
+                        colorFrom: ffffffff
+                        colorTo: bf92f9ff
+                        sizeTo: 46
+                        strokeFrom: 4.8
+                        lifetime: 25
+                        layer: 70
+                        interp: pow3Out
+                        }
+                        {
+                        type: ParticleEffect
+                        colorFrom: ffffffff
+                        colorTo: bf92f9ff
+                        length: 60
+                        line: true
+                        strokeFrom: 3
+                        lenFrom: 30
+                        interp: pow3Out
+                        lifetime: 25
+                        layer: 71
+                        cone: 360
+                        particles: 16
+                        }
+                    ]
+                }
+                despawnUnit: saproxid-bomb
+                }
+            ]
+        }
+    }
+
+
+
+    {
+        mirror: false
+        x: 0
+        y: 18
+        reload: 140
+        shoot: {
+            shots: 3
+            shotDelay: 8
+        }
+        inaccuracy: 10
+        shootSound: shootArtillerySap
+        shootCone: 8
+
+        bullet: {
+            type: BasicBulletType
+
+            recoil: 1.1
+            status: sapped
+            statusDuration: 480
+            despawnShake: 3
+
+            backColor: bf92f9ff
+            frontColor: bf92f9ff
+            shrinkY: 0
+            drag: 0.02
+            width: 18
+            height: 24
+            keepVelocity: false
+            splashDamage: 120
+            damage: 90
+            splashDamageRadius: 40
+            speed: 8
+            lifeScaleRandMax: 1.2
+            lifeScaleRandMin: 0.8
+            velocityScaleRandMin: 0.6
+            lifetime: 30
+
+            trailColor: be92f928
+            trailInterval: 2
+            trailRotation: true
+            trailLength: 30
+            trailWidth: 3
+            trailEffect: {
+            type: ParticleEffect
+            particles: 1
+            cone: 20
+            length: -30
+            colorFrom: bf92f9ff
+            colorTo: bf92f9ff
+            interp: pow3Out
+            line: true
+            strokeFrom: 3
+            lenFrom: 2
+            lenTo: 16
+            lifetime: 45
+            }
+            shootEffect: {
+                type: ParticleEffect
+                colorFrom: bf92f9
+                colorTo: bf92f9
+                length: 85
+                useRotation: true
+                sizeFrom: 12
+                sizeTo: 0
+                interp: pow3Out
+                lifetime: 40
+                cone: 40
+                particles: 4
+            }
+            smokeEffect: {
+                type: ParticleEffect
+                colorFrom: bf92f980
+                colorTo: bf92f900
+                length: 24
+                rotWithParent: true
+                sizeFrom: 7
+                sizeChangeStart: 20
+                sizeTo: 7
+                interp: pow3Out
+                lifetime: 95
+                cone: 60
+                particles: 7
+            }
+
+            hitEffect: {
+                type: MultiEffect
+                effects: [
+                    {
+                    type: ExplosionEffect
+                    lifetime: 30
+                    waveRad: 40
+                    waveStroke: 4
+                    waveLife: 18
+                    sparkRad: 50
+                    smokeRad: 40
+                    smokeSize: 15
+                    smokes: 6
+                    sparks: 8
+                    sparkStroke: 2
+                    sparkLen: 14
+                    sparkColor: bf92f9
+                    smokeColor: bf92f980
+                    waveColor: bf92f9
+                    }
+                    {
+                    type: ParticleEffect
+                    colorFrom: bf92f9
+                    colorTo: bf92f9
+                    length: 80
+                    useRotation: true
+                    sizeFrom: 10
+                    sizeTo: 0
+                    interp: pow3Out
+                    lifetime: 40
+                    cone: 40
+                    particles: 8
+                    }
+                ]
+            }
+            despawnEffect: {
+                type: MultiEffect
+                effects: [
+                    {
+                    type: ExplosionEffect
+                    lifetime: 30
+                    waveRad: 40
+                    waveStroke: 4
+                    waveLife: 18
+                    sparkRad: 50
+                    smokeRad: 40
+                    smokeSize: 15
+                    smokes: 3
+                    sparks: 6
+                    sparkStroke: 2
+                    sparkLen: 14
+                    sparkColor: bf92f9
+                    smokeColor: bf92f980
+                    waveColor: bf92f9
+                    }
+                    {
+                    type: ParticleEffect
+                    colorFrom: bf92f9
+                    colorTo: bf92f9
+                    length: 80
+                    useRotation: true
+                    sizeFrom: 10
+                    sizeTo: 0
+                    interp: pow3Out
+                    lifetime: 40
+                    cone: 40
+                    particles: 4
+                    }
+                ]
+            }
+            lightningColor: bf92f9
+            lightning: 2
+            lightningDamage: 35
+            lightningLength: 15
+            lightningLengthRand: 7
+            lightningCone: 50
+
+            hitSound: explosionArtilleryShock
+            despawnSound: explosionArtilleryShock
+        }
+    }
+]

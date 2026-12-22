@@ -1,0 +1,343 @@
+type: legs
+name: Cygnus
+description: Fires barrages of charged energy bolts at enemy targets. Can step over most terrain.
+
+research: corvus
+speed: 0.4
+health: 78000
+fogRadius: 30
+rotateSpeed: 1
+armor: 30
+hitSize: 52
+drownTimeMultiplier: 6.5
+
+drawShields: false
+
+allowLegStep: true
+
+stepSound: walkerStep
+stepSoundVolume: 1.2
+stepSoundPitch: 0.8
+
+stepShake: 1.7
+hovering: true
+legCount: 6
+legBaseOffset: 12
+legLength: 19.5
+legMoveSpace: 1
+groundLayer: 75
+
+abilities: [
+  {
+    type: RepairFieldAbility
+    sameTypeHealMult: 0.1
+    maxTargets: 18
+    smartHeal: true
+    smartDowntime: 360
+    reload: 200
+    amount: 300
+    healPercent: 0.08
+    range: 100
+    soundVolume: 0.6
+  }
+]
+
+weapons: [
+  {
+    x: 12
+    y: 21
+    reload: 61
+    shootCone: 80
+
+    shootSound: shootMissilePlasma
+    soundPitchMin: 0.7
+    soundPitchMax: 0.9
+
+    shootStatus: slow
+    shootStatusDuration: 100
+
+    parts: [
+      {
+        type: FlarePart
+        radius: 0
+        radiusTo: 25
+        stroke: 2
+        spinSpeed: 6
+        color1: 98ffa9
+        color2: 98ffa9
+        progress: charge
+        x: 0
+        y: 0
+      }
+    ]
+    inaccuracy: 40
+    shoot: {
+      firstShotDelay: 30
+    }
+    bullet: {
+      type: BulletType
+
+      damage: 75
+      splashDamage: 100
+      splashDamageRadius: 48
+      armorMultiplier: 0.5
+      healPercent: 2
+
+      despawnShake: 2
+      despawnSound: shootLancer
+      hitSound: shootLancer
+      hitSoundPitchRange: 0.1
+      hitSoundPitch: 1.2
+      collidesTeam: true
+
+      parts: [
+        {
+          type: FlarePart
+          radius: 25
+          radiusTo: 15
+          stroke: 4
+          spinSpeed: 2
+          color1: 98ffa9
+          color2: 98ffa9
+          x: 0
+          y: 0
+        }
+      ]
+      lifetime: 120
+      speed: 3
+      followAimSpeed: 1.5
+      trailLength: 20
+      trailWidth: 2
+      trailColor: 98ffa9
+      trailEffect: missileTrail
+      trailInterval: 5
+
+      despawnEffect: {
+        type: ExplosionEffect
+        lifetime: 15
+        waveRad: 48
+        waveStroke: 2
+        waveLife: 8
+        sparkRad: 35
+        smokeRad: 30
+        smokeSize: 14
+        smokes: 5
+        sparks: 7
+        sparkStroke: 2
+        sparkLen: 36
+        sparkColor: 98ffa9
+        smokeColor: 98ffa980
+        waveColor: 98ffa9
+      }
+      hitEffect: {
+        type: ExplosionEffect
+        lifetime: 15
+        waveRad: 48
+        waveStroke: 2
+        waveLife: 8
+        sparkRad: 35
+        smokeRad: 30
+        smokeSize: 14
+        smokes: 5
+        sparks: 7
+        sparkStroke: 2
+        sparkLen: 36
+        sparkColor: 98ffa9
+        smokeColor: 98ffa980
+        waveColor: 98ffa9
+      }
+      shootEffect: {
+        type: MultiEffect
+        effects: [
+          {
+          type: WaveEffect
+          colorFrom: 98ffa9
+          colorTo: 98ffa9
+          sizeTo: 30
+          strokeFrom: 4.8
+          lifetime: 25
+          interp: pow3Out
+          }
+          {
+          type: ParticleEffect
+          colorFrom: 98ffa9
+          colorTo: 98ffa9
+          length: 40
+          line: true
+          strokeFrom: 3
+          lenFrom: 14
+          interp: pow3Out
+          lifetime: 20
+          cone: 360
+          particles: 8
+          }
+        ]
+      }
+
+      fragBullets: 4
+      fragSpread: 90
+      fragRandomSpread: 0
+      fragBullet: {
+        type: LaserBulletType
+        damage: 45
+        sideAngle: 0
+        sideWidth: 0
+        sideLength: 0
+        width: 20
+        length: 120
+        colors: [98ffa9aa, 98ffa9, ffffff]
+        healPercent: 1
+        collidesTeam: true
+      }
+    }
+  }
+
+  {
+    x: 28
+    y: 10
+    reload: 85
+    shootCone: 80
+
+    shootSound: shootMissilePlasma
+    soundPitchMin: 0.7
+    soundPitchMax: 0.9
+
+    shootStatus: slow
+    shootStatusDuration: 100
+
+    parts: [
+      {
+        type: FlarePart
+        radius: 0
+        radiusTo: 25
+        stroke: 2
+        spinSpeed: 6
+        color1: 98ffa9
+        color2: 98ffa9
+        progress: charge
+        x: 0
+        y: 0
+      }
+    ]
+    inaccuracy: 40
+    shoot: {
+      firstShotDelay: 30
+    }
+    bullet: {
+      type: BulletType
+
+      damage: 90
+      splashDamage: 135
+      splashDamageRadius: 48
+      armorMultiplier: 0.5
+      healPercent: 2
+
+      despawnShake: 2
+      despawnSound: shootLancer
+      hitSound: shootLancer
+      hitSoundPitchRange: 0.1
+      hitSoundPitch: 1.2
+      collidesTeam: true
+
+      parts: [
+        {
+          type: FlarePart
+          radius: 25
+          radiusTo: 15
+          stroke: 4
+          spinSpeed: 2
+          color1: 98ffa9
+          color2: 98ffa9
+          x: 0
+          y: 0
+        }
+      ]
+      lifetime: 120
+      speed: 3
+      followAimSpeed: 1.5
+      trailLength: 20
+      trailWidth: 2
+      trailColor: 98ffa9
+      trailEffect: missileTrail
+      trailInterval: 5
+
+      despawnEffect: {
+        type: ExplosionEffect
+        lifetime: 15
+        waveRad: 48
+        waveStroke: 2
+        waveLife: 8
+        sparkRad: 35
+        smokeRad: 30
+        smokeSize: 14
+        smokes: 5
+        sparks: 7
+        sparkStroke: 2
+        sparkLen: 36
+        sparkColor: 98ffa9
+        smokeColor: 98ffa980
+        waveColor: 98ffa9
+      }
+      hitEffect: {
+        type: ExplosionEffect
+        lifetime: 15
+        waveRad: 48
+        waveStroke: 2
+        waveLife: 8
+        sparkRad: 35
+        smokeRad: 30
+        smokeSize: 14
+        smokes: 5
+        sparks: 7
+        sparkStroke: 2
+        sparkLen: 36
+        sparkColor: 98ffa9
+        smokeColor: 98ffa980
+        waveColor: 98ffa9
+      }
+      shootEffect: {
+        type: MultiEffect
+        effects: [
+          {
+          type: WaveEffect
+          colorFrom: 98ffa9
+          colorTo: 98ffa9
+          sizeTo: 30
+          strokeFrom: 4.8
+          lifetime: 25
+          interp: pow3Out
+          }
+          {
+          type: ParticleEffect
+          colorFrom: 98ffa9
+          colorTo: 98ffa9
+          length: 40
+          line: true
+          strokeFrom: 3
+          lenFrom: 14
+          interp: pow3Out
+          lifetime: 20
+          cone: 360
+          particles: 8
+          }
+        ]
+      }
+
+      fragBullets: 4
+      fragSpread: 90
+      fragRandomSpread: 0
+      fragBullet: {
+        type: LaserBulletType
+        damage: 80
+        sideAngle: 0
+        sideWidth: 0
+        sideLength: 0
+        width: 20
+        length: 120
+        colors: [98ffa9aa, 98ffa9, ffffff]
+        healPercent: 1
+        collidesTeam: true
+      }
+    }
+  }
+]

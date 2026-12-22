@@ -1,0 +1,15 @@
+type: PayloadRouter
+name: Large Payload Router
+description: A larger payload router.
+size: 5
+
+category: units
+research: a-un002-payload-conveyor-large
+
+canOverdrive: false
+payloadLimit: 5
+
+requirements: [
+  thorium/10
+  graphite/15
+]
