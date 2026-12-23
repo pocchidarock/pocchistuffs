@@ -44,6 +44,42 @@ abilities: [
 
 weapons: [
   {
+    name: point-defense-mount
+    type: PointDefenseWeapon
+    x: 10
+    y: -6
+    reload: 6
+    rotate: true
+    targetInterval: 12
+    targetSwitchInterval: 12
+
+    bullet: {
+      type: BulletType
+      shootEffect: sparkShoot
+      hitEffect: pointHit
+      maxRange: 150
+      damage: 45
+    }
+  }
+  {
+    name: point-defense-mount
+    type: PointDefenseWeapon
+    x: 18
+    y: -13
+    reload: 6
+    rotate: true
+    targetInterval: 12
+    targetSwitchInterval: 12
+
+    bullet: {
+      type: BulletType
+      shootEffect: sparkShoot
+      hitEffect: pointHit
+      maxRange: 150
+      damage: 45
+    }
+  }
+  {
     x: 12
     y: 21
     reload: 61
