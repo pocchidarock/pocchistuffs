@@ -9,6 +9,7 @@ hitSize: 13
 useUnitCap: false
 health: 2500
 hideDatabase: true
+hidden: true
 playerControllable: false
 
 legCount: 4

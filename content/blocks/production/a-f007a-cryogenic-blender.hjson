@@ -32,7 +32,7 @@ category: crafting
 research: cryofluid-mixer
 
 requirements: [
- lead/120
+ titanium/120
  a-i001-pallarite/90
  silicon/100
  metaglass/80
