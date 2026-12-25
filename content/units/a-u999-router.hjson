@@ -1,0 +1,91 @@
+type: legs
+name: Router
+description: Router
+
+research: dagger
+speed: 6
+drag: 0.12
+health: 9999999999
+fogRadius: 16
+rotateSpeed: 1.5
+armor: 999
+hitSize: 32
+canDrown: false
+drawCell: false
+
+allowLegStep: true
+
+stepSound: walkerStep
+stepSoundVolume: 0.7
+stepSoundPitch: 1.2
+
+stepShake: 1.5
+legCount: 20
+legBaseOffset: 13
+legPairOffset: 6
+legLength: 360
+legMoveSpace: 0.8
+legExtension: -18
+legLengthScl: 0.9
+rippleScale: 4
+legSpeed: 0.2
+
+hovering: true
+shadowElevation: 2
+groundLayer: 76
+
+weapons: [
+    {
+    mirror: false
+    top: false
+    shake: 8
+    x: 0
+    y: 0
+    shootY: 90
+    reload: 200
+    recoil: 0
+    shootSound: beamPlasma
+    initialShootSound: shootBeamPlasma
+    soundPitchMin: 0.6
+    soundPitchMax: 0.8
+    continuous: true
+    parentizeEffects: true
+    shootStatus: slow
+    shootStatusDuration: 400
+    bullet: {
+        type: ContinuousLaserBulletType
+        damage: 3600
+        length: 2000
+        width: 100
+        drawSize: 4000
+        lifetime: 400
+        shake: 15
+        smokeEffect: none
+        despawnEffect: none
+        shootEffect: none
+        layer: 120
+
+        laserAbsorb: false
+
+        fadeTime: 60
+        frontLength: 300
+        backLength: 50
+        strokeFrom: 1
+
+        incendChance: 0.3
+        incendAmount: 20
+        incendSpread: 150
+        colors: [ff3333aa, ef2b2b, ef2b2bff, 000000ff]
+
+        intervalBullets: 10
+        bulletInterval: 1
+        intervalBullet: {
+            type: LightningBulletType
+            lightningColor: ef2b2bff
+            damage: 250
+            lightningLength: 900
+            lightningLengthRand: 1500
+        }
+    }
+    }
+]
