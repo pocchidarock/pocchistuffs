@@ -2,7 +2,6 @@ type: legs
 name: Router
 description: Router
 
-research: dagger
 speed: 6
 drag: 0.12
 health: 9999999999
