@@ -15,7 +15,7 @@ consumes: {
 
 coolant: {
   type: ConsumeCoolant
-  amount: 0.1
+  amount: 0.3
 }
 
 drawer: {
@@ -53,8 +53,6 @@ category: turret
 shootSound: explosionObviate
 
 research: a-t002b-course
-
-coolantMultiplier: 10
 
 shoot: {
   firstShotDelay: 15

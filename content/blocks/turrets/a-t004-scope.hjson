@@ -6,12 +6,12 @@ size: 2
 reload: 85
 rotateSpeed: 3.5
 range: 240
-minRange: 60
 shootEffect: shootScepterSecondary 
 recoil: 1
 health: 900
 shootCone: 5
 
+hideDatabase: true
 unitSort: strongest
 
 drawer: {
@@ -29,7 +29,7 @@ drawer: {
 
 coolant: {
   type: ConsumeCoolant
-  amount: 0.1
+  amount: 0.2
 }
 
 requirements: [
@@ -51,7 +51,7 @@ research: {
   ]
 }
 
-coolantMultiplier: 10
+coolantMultiplier: 5
 
 shake: 1
 ammoTypes: {

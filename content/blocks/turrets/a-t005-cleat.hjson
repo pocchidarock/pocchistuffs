@@ -13,7 +13,7 @@ shootCone: 10
 
 coolant: {
   type: ConsumeCoolant
-  amount: 0.1
+  amount: 0.2
 }
 
 requirements: [
@@ -27,7 +27,7 @@ shootSound: shootFuse
 shootSoundVolume: .75
 research: a-t003-splinter
 
-coolantMultiplier: 15
+coolantMultiplier: 7.5
 depositCooldown: 1
 
 shootY: 0

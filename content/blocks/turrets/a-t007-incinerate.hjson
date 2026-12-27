@@ -15,7 +15,7 @@ consumes: {
 
   coolant: {
   type: ConsumeCoolant
-  amount: 0.1
+  amount: 0.3
 }
 }
 targetAir: false
@@ -66,8 +66,6 @@ research: {
     }
   ]
 }
-
-coolantMultiplier: 10
 
 ammoTypes: {
   pyratite: {

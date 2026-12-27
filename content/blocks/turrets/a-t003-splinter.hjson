@@ -15,7 +15,7 @@ targetAir: false
 
 coolant: {
   type: ConsumeCoolant
-  amount: 0.1
+  amount: 0.2
 }
 
 requirements: [
@@ -40,7 +40,7 @@ research: {
   ]
 }
 
-coolantMultiplier: 10
+coolantMultiplier: 5
 
 shake: 1
 velocityRnd: .3
